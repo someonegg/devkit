@@ -12,12 +12,13 @@
 ## Skills
 
 | 技能 | 说明 |
-|------|------|
-| `open-task-explorer` | 针对开放式任务探索并比较不同框架、选项或草稿，再综合形成更完善的结果。 |
-| `feature-dev` | 通过面向不确定性的代码库探索、多种架构方案比较、经批准的 ExecPlan、按里程碑实现与质量评审，端到端交付功能。 |
-| `decision-record` | 评估技术决策是否值得单独记录为 ADR，并按照项目的 MADR 约定创建或更新 ADR 文件。 |
-| `simplify` | 简化指定范围内的代码、测试和文档，保留既有行为、有效覆盖和关键信息。 |
-| `repo-health` | 并行启动三个分别侧重代码、测试和文档的子 agent，寻找仓库腐化信号。 |
+| --- | --- |
+| [`decision-record`](./skills/decision-record/SKILL.md) | 评估技术决策是否值得单独记录为 ADR，并遵循项目约定或 MADR 创建或更新 ADR 文件。 |
+| [`diff-review`](./skills/diff-review/SKILL.md) | 以全新、无偏见的视角审查未提交修改、commit 或分支 diff。 |
+| [`feature-dev`](./skills/feature-dev/SKILL.md) | 通过面向不确定性的代码库探索、多种架构方案比较、经批准的 ExecPlan、按里程碑实现与质量评审，端到端交付功能。 |
+| [`open-task-explorer`](./skills/open-task-explorer/SKILL.md) | 针对开放式任务探索并比较不同框架、选项或草稿，再综合形成更完善的结果。 |
+| [`repo-health`](./skills/repo-health/SKILL.md) | 审查仓库代码、测试和文档中的腐化、不一致及维护问题。 |
+| [`simplify`](./skills/simplify/SKILL.md) | 简化指定范围内的代码、测试和文档，保留既有行为、有效覆盖和关键信息。 |
 
 ## 安装
 

@@ -12,12 +12,13 @@ A lightweight AI developer assistant toolkit containing reusable skills and shar
 ## Skills
 
 | Skill | Description |
-|-------|-------------|
-| `open-task-explorer` | Explores and compares distinct frames, options, or drafts for open-ended tasks, then synthesizes a stronger result. |
-| `feature-dev` | End-to-end feature development through uncertainty-driven codebase exploration, competing architecture designs, an approved ExecPlan, milestone-based implementation, and quality review. |
-| `decision-record` | Assesses whether a technical decision warrants a standalone ADR and creates or updates ADR files using the project's MADR conventions. |
-| `simplify` | Simplifies scoped code, tests, and documentation while preserving behavior, meaningful coverage, and essential information. |
-| `repo-health` | Launches three parallel subagents focused on code, tests, and documentation to identify signs of repository decay. |
+| --- | --- |
+| [`decision-record`](./skills/decision-record/SKILL.md) | Assesses whether a technical decision warrants a standalone ADR and creates or updates ADR files following project conventions or MADR. |
+| [`diff-review`](./skills/diff-review/SKILL.md) | Reviews uncommitted changes, commits, or branch diffs with a fresh, unbiased perspective. |
+| [`feature-dev`](./skills/feature-dev/SKILL.md) | Delivers features end-to-end through uncertainty-driven codebase exploration, competing architecture designs, an approved ExecPlan, milestone-based implementation, and quality review. |
+| [`open-task-explorer`](./skills/open-task-explorer/SKILL.md) | Explores and compares distinct frames, options, or drafts for open-ended tasks, then synthesizes a stronger result. |
+| [`repo-health`](./skills/repo-health/SKILL.md) | Reviews repository code, tests, and documentation for decay, inconsistencies, and maintenance issues. |
+| [`simplify`](./skills/simplify/SKILL.md) | Simplifies scoped code, tests, and documentation while preserving behavior, meaningful coverage, and essential information. |
 
 ## Installation
 

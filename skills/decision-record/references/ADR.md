@@ -13,12 +13,10 @@ Recommend a standalone ADR when at least two criteria apply:
 
 ## Files and Status
 
-- Default path: `docs/adr/NNNN-<slug>.md`; use the next unused sequence number, padded to four digits.
+- Default path: `docs/adr/NNNN-<slug>.md`, using the next unused four-digit sequence number.
 - Slugs are lowercase and hyphenated, describing the decision.
 - Status lifecycle: `proposed` -> `accepted` -> `superseded by ADR-NNNN`.
-- Acceptance requires evidence that the decision is final. Replacement requires explicit authorization and an accepted replacement record.
-- Detect possible replacements through a shared decision surface or explicit reversal language. Refinements and partial overlap do not establish replacement.
-- Link superseded records to their replacements using relative file links.
+- Keep frontmatter `status` as plain text (e.g. `superseded by ADR-0005`), and link to the replacement record in the body using a relative file link.
 
 ## MADR Template
 
