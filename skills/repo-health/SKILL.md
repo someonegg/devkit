@@ -5,7 +5,7 @@ description: Review repository code, tests, and documentation for decay, inconsi
 
 # Repository Health
 
-Use the user's scope; otherwise review the current repository. By default, review and recommend without modifying files. Launch parallel read-only subagents for these review focuses (skip any focus that clearly does not apply to a narrow scope):
+Use the user's scope; otherwise review the current repository. By default, review and recommend without modifying files. Launch parallel read-only **built-in subagents** with a **clean context** for these review focuses (skip any focus that clearly does not apply to a narrow scope):
 
 - **Code:** Obsolete paths, duplicate implementations, outdated abstractions, compatibility remnants, and responsibility drift.
 - **Tests:** Redundant or ineffective coverage, fragile assertions, excessive mocking, historical stubs, and divergence from current behavior.

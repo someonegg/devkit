@@ -7,7 +7,7 @@ description: Deliver features end to end through uncertainty-driven exploration,
 
 Deliver features through a structured workflow: understand the request and codebase, resolve open questions, compare architecture approaches, write an ExecPlan, implement by milestone, and complete a quality review.
 
-Invoking `feature-dev` authorizes use of the subagents required by this workflow and the creation of code commits.
+Invoking `feature-dev` authorizes the creation of code commits and the use of **built-in subagents** with a **clean context** (passing only each phase's explicit inputs, not prior conversation history).
 
 ## Feature Packet
 

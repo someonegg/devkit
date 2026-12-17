@@ -5,7 +5,7 @@ description: Simplify scoped code, tests, and documentation while preserving beh
 
 # Simplify
 
-Use the user's scope; otherwise default to all local changes (staged, unstaged, and untracked). Launch one subagent with edit permissions to simplify and validate the changes within scope, focusing on clarity and maintainability:
+Use the user's scope; otherwise default to all local changes (staged, unstaged, and untracked). Launch one **built-in subagent** with edit permissions and a **clean context** to simplify and validate the changes within scope, focusing on clarity and maintainability:
 
 - **Code:** Reduce unnecessary complexity, duplication, and low-value abstractions so intent is clear, while preserving public interfaces, behavior, and concurrency or timing guarantees.
 - **Tests:** Trim redundant or fragile test code and favor clear behavior and contract assertions, while preserving meaningful coverage across test levels.
